@@ -231,6 +231,10 @@ export function SiteNav({ basePath = "" }: { basePath?: "" | "/" } = {}) {
               id="mobile-nav"
               aria-label="Main"
               aria-hidden={!open}
+              // aria-hidden alone left the demo button in the tab order while
+              // the panel was folded shut. inert takes the whole panel out of
+              // focus and the accessibility tree until it opens.
+              inert={!open}
               className="min-h-0 overflow-hidden"
             >
               <div className="border-t border-white/[0.07] pb-xl pt-lg">
