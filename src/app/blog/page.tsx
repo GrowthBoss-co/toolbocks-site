@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LINK } from "@/components/blog/blocks";
 import { BlogShell, formatDate } from "@/components/blog/blog-shell";
 import { getAllPosts } from "@/content/blog";
 import { buildBlogIndexSchema, jsonLd } from "@/lib/structured-data";
 
-const TITLE = "ToolBocks Blog | Outbound calling, coaching and cadences";
+const TITLE ="ToolBocks Blog | Outbound calling, coaching and cadences";
 const DESCRIPTION =
   "Guides for outbound sales teams on GoHighLevel and Salesforce: power dialers, live call coaching, calling hours, cadences and cold calling.";
 
@@ -47,6 +48,27 @@ export default function BlogIndex() {
           <p className="text-eyebrow">Blog</p>
           <h1 className="heading-h2 mt-lg text-balance">Outbound calling, coaching and cadences</h1>
           <p className="text-large mt-lg text-soft-400">{DESCRIPTION}</p>
+          <div className="mt-xl flex flex-col gap-md text-soft-200">
+            <p>
+              The posts cover three topics: power dialing, meaning how dialers work and when they pay off; live call
+              coaching, meaning how a rep handles an objection while the call is still going; and calling compliance,
+              meaning legal calling windows, opt-outs and abandon rates.
+            </p>
+            <p>
+              ToolBocks is an AI sales engagement platform and power dialer for GoHighLevel and Salesforce teams, built
+              by Growth Boss in Oakville, Ontario. The guides draw on how it runs: a coach that reads the live transcript
+              and puts the counter to an objection on screen, and calling windows mapped for 427 area codes, so numbers
+              outside their legal window are held. Start with{" "}
+              <Link href="/blog/what-is-a-power-dialer" className={LINK}>
+                what a power dialer is
+              </Link>
+              , or{" "}
+              <Link href="/" className={LINK}>
+                see how ToolBocks works
+              </Link>
+              .
+            </p>
+          </div>
         </header>
 
         <ul className="mx-auto mt-5xl flex max-w-[68ch] flex-col gap-lg">

@@ -8,7 +8,7 @@ import { slugify, tokenize } from "@/content/blog/text";
  * crawler and a reader see the same page on first paint.
  */
 
-const LINK = "text-primary-200 underline decoration-primary-400/50 underline-offset-[3px] transition-colors hover:text-ink hover:decoration-ink";
+export const LINK = "text-primary-200 underline decoration-primary-400/50 underline-offset-[3px] transition-colors hover:text-ink hover:decoration-ink";
 
 export function Inline({ text }: { text: string }) {
   return (
