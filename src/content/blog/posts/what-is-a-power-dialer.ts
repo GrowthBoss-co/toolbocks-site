@@ -8,12 +8,16 @@ export const whatIsAPowerDialer: Post = {
     "A power dialer calls the next lead as soon as a rep is free. How it works, how it differs from predictive and parallel dialers, and when it pays off.",
   primaryKeyword: "what is a power dialer",
   published: "2026-11-19",
-  updated: "2026-11-27",
+  updated: "2026-11-29",
   readingMinutes: 7,
   answer:
     "A **power dialer** is calling software that dials the next number on a list automatically as soon as a rep finishes a call, one line per rep. It removes manual dialing and waiting between calls, so a rep spends more of the day talking to people, without the dropped calls that predictive dialers can cause.",
   sections: [
     { type: "h2", text: "How a power dialer works" },
+    {
+      type: "p",
+      text: "**Power dialing** means working through a call list with software that dials the next number as soon as the rep finishes the previous call, one line per rep.",
+    },
     {
       type: "p",
       text: "A rep loads a list of leads, usually from the CRM, and starts a session. From there the dialer handles the mechanics that used to eat the day:",
@@ -39,7 +43,7 @@ export const whatIsAPowerDialer: Post = {
     { type: "h2", text: "Power dialer vs predictive, parallel and preview dialers" },
     {
       type: "p",
-      text: "\"Dialer\" covers four quite different tools. The difference is how many lines ring for each rep, and who decides when the next call starts.",
+      text: "The main difference between a power dialer and a parallel dialer is lines per rep. A power dialer rings one number per rep and starts the next call only when the rep is free. A parallel dialer rings several numbers at once for a single rep and connects the first person who answers. \"Dialer\" covers four quite different tools, and they differ on two points: how many lines ring for each rep, and who decides when the next call starts.",
     },
     {
       type: "table",
