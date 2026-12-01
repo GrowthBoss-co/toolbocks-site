@@ -1,6 +1,6 @@
 import type { Post } from "@/content/blog";
 import { plainText } from "@/content/blog/text";
-import { AGENCY_URL, SITE_URL } from "@/lib/content";
+import { AGENCY_URL, ENTITY_SENTENCE, SITE_URL } from "@/lib/content";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
@@ -154,8 +154,9 @@ export function buildStructuredData() {
         "@id": org,
         name: "ToolBocks",
         url: SITE_URL,
-        description:
-          "AI sales engagement platform: power dialer, multi-channel cadences, lead research, AI audits and pipeline reporting.",
+        // The same sentence /llms.txt opens with, so search and AI engines read
+        // one consistent description of what ToolBocks is and who built it.
+        description: ENTITY_SENTENCE,
         logo: {
           "@type": "ImageObject",
           url: `${SITE_URL}/assets/icon-512.png`,
@@ -182,7 +183,9 @@ export function buildStructuredData() {
         "@id": site,
         url: SITE_URL,
         name: "ToolBocks",
+        description: ENTITY_SENTENCE,
         publisher: { "@id": org },
+        about: { "@id": `${SITE_URL}/#software` },
         inLanguage: "en-CA",
       },
       {
@@ -201,6 +204,10 @@ export function buildStructuredData() {
           "AI lead research and enrichment",
           "AI-generated sales audits and proposals",
           "Pipeline and rep performance reporting",
+          // Both stated on the page: the integrations section ("Works natively
+          // with GoHighLevel and Salesforce") and the stats row.
+          "Native GoHighLevel and Salesforce integration",
+          "427 area codes mapped to legal calling windows",
         ],
       },
     ],

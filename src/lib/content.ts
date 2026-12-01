@@ -25,6 +25,13 @@ export const APP_URL = "https://app.toolbocks.com";
 
 export const AGENCY_URL = "https://growthboss.co";
 
+/**
+ * The one sentence used everywhere the product is introduced: /llms.txt and
+ * the Organization / WebSite JSON-LD. Keep the wording identical in each place.
+ */
+export const ENTITY_SENTENCE =
+  "ToolBocks is an AI sales engagement platform and power dialer for GoHighLevel and Salesforce teams, built by Growth Boss in Oakville, Ontario.";
+
 export const navLinks = [
   // Four links, per Bahaa: Features (the carousel), How it works, Benefits,
   // Pricing. Integrations and "Why ToolBocks" came off the bar.

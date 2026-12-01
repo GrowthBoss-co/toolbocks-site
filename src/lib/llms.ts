@@ -2,6 +2,7 @@ import { getAllPosts, type Block, type Post } from "@/content/blog";
 import {
   AGENCY_URL,
   DEMO_URL,
+  ENTITY_SENTENCE,
   SITE_URL,
   featureCatalog,
   footer,
@@ -21,8 +22,7 @@ import {
  */
 
 /** The one sentence used everywhere the product is introduced. */
-const ENTITY =
-  "ToolBocks is an AI sales engagement platform and power dialer for GoHighLevel and Salesforce teams, built by Growth Boss in Oakville, Ontario.";
+const ENTITY = ENTITY_SENTENCE;
 
 /** Site-relative markdown links become absolute, since the file is read off-site. */
 function absolute(text: string): string {
